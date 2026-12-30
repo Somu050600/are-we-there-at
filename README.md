@@ -4,6 +4,18 @@ Arrival alarm for trips. Share a destination from a maps app, start a trip, and
 the app shows live straight-line distance in a notification and rings when you
 arrive. Requires Google Play Services.
 
+[![Get APK](https://img.shields.io/github/v/release/Somu050600/are-we-there-at?style=for-the-badge&logo=android&logoColor=white&label=Get%20APK&color=2ea44f)](https://github.com/Somu050600/are-we-there-at/releases/latest)
+
+<p align="center">
+  <img src="docs/screenshots/sheet.png" width="24%" alt="Saving a shared place with an icon, alarm radius and early ring">
+  <img src="docs/screenshots/home.png" width="24%" alt="Home screen with a running trip, 3.8 km left">
+  <img src="docs/screenshots/direction.png" width="24%" alt="Direction screen with arrival time and an arrow to the destination">
+  <img src="docs/screenshots/arrival.png" width="24%" alt="Full-screen arrival alarm with Stop and Snooze">
+</p>
+<p align="center">
+  <img src="docs/screenshots/notification.png" width="60%" alt="Trip notification with distance left, progress, Pause and Stop Tracking">
+</p>
+
 ## Using the app
 
 1. Share a place with this app: a Google Maps place or dropped pin (including
